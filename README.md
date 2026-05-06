@@ -2,6 +2,8 @@
 
 A Flutter app that turns a phone into a Bluetooth HID input controller for a PC.
 
+Android App: https://drive.google.com/file/d/1SujEWYmz0vkH51os1r-ZvGJbIFf1qDfZ/view?usp=sharing
+
 ## Overview
 This project provides:
 - Bluetooth HID mouse and keyboard reporting (Android native path)
